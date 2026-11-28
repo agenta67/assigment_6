@@ -18,6 +18,6 @@ public class TaskO {
                 i = j - 1;
             }
         }
-        System.out.println(count);
+
     }
 }
