@@ -18,6 +18,5 @@ public class TaskO {
                 i = j - 1;
             }
         }
-
     }
 }
