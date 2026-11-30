@@ -1,20 +1,18 @@
 import java.util.Scanner;
 public class TaskL {
     public static void main(String[] args) {
-        Scanner in = new Scanner(System.in);
-        int n = in.nextInt();
-        int[] numbers = new int[n];
-        for (int i = 0; i < n; i++) {
-            numbers[i] = in.nextInt();
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        char c = sc.next().charAt(0);
+        int b = sc.nextInt();
+        if (c == '+') {
+            System.out.println(a + b);
+        } else if (c == '-') {
+            System.out.println(a - b);
+        } else if (c == '*') {
+            System.out.println(a * b);
+        } else if (c == '/') {
+            System.out.println(a / b);
         }
-        int petya = in.nextInt();
-        int position = n + 1;
-        for (int i = 0; i < n; i++) {
-            if (numbers[i] < petya) {
-                position = i + 1;
-                break;
-            }
-        }
-        System.out.println(position);
     }
 }
